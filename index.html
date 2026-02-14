@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Will You Be My Valentine?</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="background-blur"></div>
+
+<div class="card" id="mainCard">
+    <h1 class="title">Will You Be My Valentine?</h1>
+
+    <div class="button-container" id="questionButtons">
+        <button id="yesBtn" class="btn primary">Yes</button>
+        <button id="noBtn" class="btn secondary">No</button>
+    </div>
+
+    <div id="loveSection" class="hidden">
+        <p class="loveText">
+            You are genuinely one of the most incredible people I’ve ever met.
+            Your energy, your intelligence, your kindness — it’s rare.
+            You make ordinary moments feel unforgettable.
+            Being around you feels calm, exciting, and real at the same time.
+            If you say yes, I promise this won’t just be a question —
+            it’ll be the start of something special.
+        </p>
+
+        <h2 class="moodTitle">How are you feeling today?</h2>
+
+        <div class="moodButtons">
+            <button onclick="goTo('sad.html')" class="mood">Sad</button>
+            <button onclick="goTo('anxious.html')" class="mood">Anxious</button>
+            <button onclick="goTo('happy.html')" class="mood">Happy</button>
+            <button onclick="goTo('disappointed.html')" class="mood">Disappointed</button>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
